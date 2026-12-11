@@ -17,3 +17,11 @@ o.exec_on_start("omarchy-toggle-idle stay-awake")
 -- Omarchy's stock 875x600 float size is dwarfed by the 40" ultrawide. About is
 -- exempt: omarchy-launch-about sizes it to hug the fastfetch content each launch.
 o.window({ tag = "floating-window" }, { size = { 2000, 1300 } })
+
+-- Windows sits on the other NVMe, outside systemd-boot's menu. BootNext is
+-- one-shot, so the reboot after Windows lands back in Omarchy.
+o.bind(
+	"SUPER + CTRL + SHIFT + W",
+	"Reboot into Windows",
+	[[sh -c 'n=$(efibootmgr | sed -n "s/^Boot\([0-9A-F]\{4\}\)\* Windows Boot Manager.*/\1/p" | head -1); [ -n "$n" ] && pkexec efibootmgr --quiet --bootnext "$n" && omarchy-system reboot']]
+)
