@@ -115,12 +115,3 @@ o.bind("SUPER + CTRL + comma", "Toggle silencing notifications", "hokum dnd togg
 o.bind("SUPER + ALT + comma", "Invoke last notification", "hokum invoke")
 
 o.bind("SUPER + D", "oma-cast launcher", hl.dsp.global("oma-cast:toggle"))
-
-hl.unbind("SUPER + SHIFT + F")
-hl.unbind("SUPER + ALT + SHIFT + F")
-o.bind("SUPER + SHIFT + F", "File manager", { launch = "/home/honza/.local/bin/strata" })
-o.bind(
-	"SUPER + ALT + SHIFT + F",
-	"File manager (cwd)",
-	'uwsm-app -- /home/honza/.local/bin/strata "$(omarchy-cmd-terminal-cwd)"'
-)

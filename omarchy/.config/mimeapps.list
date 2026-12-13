@@ -65,6 +65,6 @@ x-content/video-dvd=vlc.desktop
 x-content/video-vcd=vlc.desktop
 x-content/video-svcd=vlc.desktop
 x-scheme-handler/mailto=brave-browser.desktop
-inode/directory=io.github.lgse.Strata.desktop
+inode/directory=folio.desktop
 x-scheme-handler/slack=slack.desktop
 x-scheme-handler/claude-cli=claude-code-url-handler.desktop
