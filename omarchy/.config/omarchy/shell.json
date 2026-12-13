@@ -7,6 +7,9 @@
     "lock": 300,
     "screensaver": 150
   },
+  "dock": {
+    "visibility": "hidden"
+  },
   "bar": {
     "layout": {
       "center": [
